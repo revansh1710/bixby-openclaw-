@@ -1,0 +1,15 @@
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+output/
+*.db
+*.sqlite3
+.git/
+tests/
+docs/
+bixby/
