@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: bixby-openclaw-notion
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DEMO_MODE
+        value: "false"
+      - key: GEMINI_MODEL
+        value: "gemini-3.5-flash-lite"
+      - key: WEBHOOK_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: NOTION_API_KEY
+        sync: false
+      - key: NOTION_PARENT_PAGE_ID
+        sync: false
